@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miraclebedsheets.onrender.com/sitemap.xml
